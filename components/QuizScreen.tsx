@@ -81,7 +81,7 @@ export default function QuizScreen({ questions, onComplete }: QuizScreenProps) {
           <motion.div
             key={currentIndex}
             className="relative h-[220px] sm:h-[260px] rounded-[12px] overflow-hidden"
-            style={{ backgroundColor: "#F5F5F5" }}
+            style={{ backgroundColor: "#FFFFFF" }}
             initial={{ opacity: 0, scale: 0.94 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.94 }}
